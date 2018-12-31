@@ -11,7 +11,7 @@ Check out the other features included : [Features](//github.com/popsUlfr/Proton/
 
 Gallium exposes a Heads-Up Display that you can use to monitor various informations : [Gallium HUD](//github.com/popsUlfr/Proton/wiki/Gallium-HUD)
 
-Checkout out https://github.com/iXit/Mesa-3D for issues pertaining to the nine patches.
+Check out https://github.com/iXit/Mesa-3D for issues pertaining to the nine patches.
 
 ***
 
