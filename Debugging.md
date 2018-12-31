@@ -27,7 +27,7 @@ use `./run` to launch the game, winecfg, regedit, etc...
   - `./run regedit`, keys of interest
     + `HKEY_CURRENT_USER\Software\Wine\Direct3DNine\ModulePath` (path to the `d3dadapter9.so.1`)
     + `HKEY_CURRENT_USER\Software\Wine\DllRedirects\d3d9` (if d3d9 is redirected to `d3d9-nine.dll`, gallium nine on/off switch)
-  - For winetricks copy `./run` to `./run_winetricks`, edit it to look something like the folliwing and you may invoke `./run_winetricks` and install anything you like with it in the game's prefix.
+  - For winetricks copy `./run` to `./run_winetricks`, edit it to look something like the following and you may invoke `./run_winetricks` and install anything you like with it in the game's prefix.
 ```
         STEAM_COMPAT_CLIENT_INSTALL_PATH="/home/popsulfr/.local/share/Steam" \
 -       "/home/popsulfr/.local/share/Steam/compatibilitytools.d/Proton_3.16-6_Gallium_Nine_Extras_0.1.2/dist/bin//wine" "${@:-${DEF_CMD[@]}}"
