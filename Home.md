@@ -2,6 +2,8 @@ Welcome to the Proton Gallium Nine Extras wiki!
 
 This proton build has Gallium Nine enabled and can take advantage of the gallium exposed d3d9 API to make directx 9 games run natively on supported gpus. See: https://wiki.ixit.cz/d3d9
 
+Check out the other features included : [Features](//github.com/popsUlfr/Proton/wiki/Features)
+
 - Refer to the [Requirements](//github.com/popsUlfr/Proton/wiki/Requirements) page to prepare the system for gallium nine.
 - Review the [Known issues](//github.com/popsUlfr/Proton/wiki/Known-issues).
 - Read the [Installation and usage](//github.com/popsUlfr/Proton/wiki/Installation-and-usage) guide to enable it in Steam.
