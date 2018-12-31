@@ -7,6 +7,7 @@ Check out the other features included : [Features](//github.com/popsUlfr/Proton/
 - Refer to the [Requirements](//github.com/popsUlfr/Proton/wiki/Requirements) page to prepare the system for gallium nine.
 - Review the [Known issues](//github.com/popsUlfr/Proton/wiki/Known-issues).
 - Read the [Installation and usage](//github.com/popsUlfr/Proton/wiki/Installation-and-usage) guide to enable it in Steam.
+- Head to the [Debugging](//github.com/popsUlfr/Proton/wiki/Debugging) page for some troubleshooting tips
 
 Gallium exposes a Heads-Up Display that you can use to monitor various informations : [Gallium HUD](//github.com/popsUlfr/Proton/wiki/Gallium-HUD)
 
