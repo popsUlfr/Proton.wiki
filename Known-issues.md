@@ -1,1 +1,1 @@
-- The Steam overlay will not work since it only ships with an OpenGL and Vulkan renderer. Gallium Nine directly talks to the gpu using the dx9 api.
+- The Steam overlay will not work since it only ships with an OpenGL and Vulkan renderer. Gallium Nine directly talks to the gpu using the dx9 api. Issue [#10](//github.com/popsUlfr/Proton/issues/10).
