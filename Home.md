@@ -11,3 +11,9 @@ Check out the other features included : [Features](//github.com/popsUlfr/Proton/
 Gallium exposes a Heads-Up Display that you can use to monitor various informations : [Gallium HUD](//github.com/popsUlfr/Proton/wiki/Gallium-HUD)
 
 Checkout out https://github.com/iXit/Mesa-3D for issues pertaining to the nine patches.
+
+***
+
+Other projects trying to implement better d3d9 support in wine : 
+- https://github.com/disks86/VK9 (d3d9 over Vulkan)
+- https://github.com/Joshua-Ashton/dxup (d3d9-dev branch, translates dx9 -> dx11 -> DXVK)
