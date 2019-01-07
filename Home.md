@@ -18,3 +18,4 @@ Check out https://github.com/iXit/Mesa-3D for issues pertaining to the nine patc
 Other projects trying to implement better d3d9 support in wine : 
 - https://github.com/disks86/VK9 (d3d9 over Vulkan)
 - https://github.com/Joshua-Ashton/dxup (d3d9-dev branch, translates dx9 -> dx11 -> DXVK)
+- https://github.com/dhewg/nine (decouples Gallium Nine from a specific wine version making usable with any wine)
